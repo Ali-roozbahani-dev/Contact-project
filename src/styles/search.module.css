@@ -1,0 +1,47 @@
+.searchContainer{    
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 30px;    
+}
+
+.searchContainer > div{    
+    flex: 1;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.searchInp{   
+    border: 1px solid #7c7c7c; 
+    padding: 15px ;
+    box-shadow: 0 0 10px #bfbfbf !important;
+    border-radius: 10px;
+    width: 600px;
+}
+
+.searchInp:focus , .searchSelect:focus{
+    outline: 0;      
+}
+
+.searchSelect{
+    cursor: pointer;    
+    box-shadow: 0 0 10px #bfbfbf; 
+    border-radius: 10px;
+    padding: 10px;
+    margin: 0 10px;
+}
+
+.searchBtn{
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    box-shadow: 0 0 10px #bfbfbf; 
+    border-radius: 10px;
+    padding: 10px;  
+}
+.searchBtn > svg{
+    margin-right: 7px;
+    font-size: 25px;
+}

@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+*{
+  font-family: sans-serif;
+}
+
+button{
+  @apply cursor-pointer
+}
+
+.container-1{
+  @apply max-w-[1400px] mx-auto
+}
+
+.flex-center{
+  @apply flex justify-center items-center
+}
+
+.row{
+  @apply flex flex-wrap w-full
+}

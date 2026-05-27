@@ -1,0 +1,8 @@
+.dashbordCard{
+    box-shadow: 0 0 10px rgb(102, 169, 58);
+    border-radius: 5px;
+    margin: 40px auto;
+    width: max-content;
+    padding: 15px 40px;
+    font-size: 20px;
+}

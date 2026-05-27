@@ -1,0 +1,23 @@
+.alertCard{
+    position: fixed;
+    z-index: 100;
+    top: 20px;
+    right: 20px;
+}
+
+.alertCard > p{
+    padding: 20px;
+    border-radius: 7px;
+    width: max-content;    
+    background-color: white;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.successAlert{
+    box-shadow: 0 0 10px rgb(0, 255, 30);    
+}
+
+.failedAlert{
+    box-shadow: 0 0 10px rgb(255, 0, 0);    
+}

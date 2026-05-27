@@ -1,0 +1,38 @@
+.formContainer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 800px;
+    background-color: rgb(131, 174, 100);
+    padding: 10px;
+    border-radius: 20px;
+    margin: 20px auto;
+}
+
+.formContainer>input{
+    display: block;
+    width: 100%;
+    border: 1px solid black;
+    padding: 10px;
+    border-radius: 5px;
+    margin: 20px 0;
+}
+.formContainer>a{
+    color: blue;
+    font-weight: bold;
+    display: block;
+    margin-top: 15px;
+}
+.formContainer>input:focus{
+    outline: 0;
+}
+.formContainer>button{
+    display: block;
+    width: 100%;
+    background-color: blue;
+    border-radius:5px;
+    color: white;
+    font-weight: bold;
+    padding: 10px;
+}
